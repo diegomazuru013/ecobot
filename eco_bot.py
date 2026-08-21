@@ -41,4 +41,10 @@ async def curiosita(ctx):
 async def info(ctx):
     await ctx.send("L'inquinamento è l'alterazione dannosa dell'equilibrio naturale del nostro pianeta causata dall'uomo, un fenomeno che trasforma risorse vitali come l'aria, l'acqua e la terra in minacce per la salute di tutti gli esseri viventi.")
 
+@bot.command()
+async def calendario(ctx):
+    with open("calendario.png","rb")as f:
+        discord_file=discord.File(f)
+    await ctx.send(file=discord_file)
+
 bot.run("your token")  # inserisci il token del tuo bot
